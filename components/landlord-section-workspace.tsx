@@ -4530,7 +4530,7 @@ export function LandlordSectionWorkspace({
                                 <span className="property-ledger-cell-note">Add a unit to get started</span>
                               )}
                             </td>
-                            <td className="property-ledger-money-cell" data-label={`Rent & Payment Status · ${rentPeriodLabel(selectedRentPeriod)} (${currency})`}>
+                            <td className="property-ledger-money-cell" data-label={`Rent · ${rentPeriodLabel(selectedRentPeriod)}`}>
                               <strong>
                                 {isMultiUnit
                                   ? `${formatAmount(row.collected, currency)} / ${formatAmount(row.expected, currency)}`
@@ -4720,7 +4720,7 @@ export function LandlordSectionWorkspace({
                                     {unit.leaseEndDate ? ` · Ends ${unit.leaseEndDate.slice(0, 10)}` : ""}
                                   </span>
                                 </td>
-                                <td className="property-ledger-money-cell" data-label={`Rent & Payment Status · ${rentPeriodLabel(selectedRentPeriod)} (${currency})`}>
+                                <td className="property-ledger-money-cell" data-label={`Rent · ${rentPeriodLabel(selectedRentPeriod)}`}>
                                   <strong>{formatAmount(unit.rentAmount, currency)}<small> /mo</small></strong>
                                   <span className={`property-ledger-rent-status is-${unit.rentStatus.toLowerCase().replaceAll("_", "-")}`}>
                                     {unit.rentStatus === "NO_TENANTS" && <UserRound size={10} aria-hidden="true" />}

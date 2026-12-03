@@ -20905,3 +20905,20 @@ body:not(#_) .tenant-portal-panel-header a,
 body:not(#_) .tenant-portal-panel-header span { color: var(--pe-text) !important; }
 body:not(#_) .tenant-portal-panel-header svg { color: var(--pe-text-tertiary) !important; }
 body:not(#_) .tenant-portal-unit-header { padding-bottom: 24px !important; min-height: 0 !important; }
+
+/* Phones: one card per row on the property overview, and scrollable tabs */
+@media (max-width: 560px) {
+  body:not(#_) .property-manager-action-cards { grid-template-columns: minmax(0, 1fr) !important; }
+  body:not(#_) .property-manager-action-card-heading { flex-wrap: wrap !important; row-gap: 6px !important; }
+  body:not(#_) .property-manage-tabs,
+  body:not(#_) .unit-manage-tabs,
+  body:not(#_) .tenant-portal-workspace-tabs {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scrollbar-width: none;
+  }
+  body:not(#_) .property-manage-tabs button,
+  body:not(#_) .unit-manage-tabs button,
+  body:not(#_) .tenant-portal-workspace-tabs button { flex: 0 0 auto !important; white-space: nowrap !important; }
+}
