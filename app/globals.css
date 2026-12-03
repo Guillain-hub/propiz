@@ -20820,3 +20820,88 @@ body:not(#_) .unit-overview-card > header button {
   body:not(#_) .property-ledger-table tbody td:last-child > * { flex-wrap: wrap !important; }
   .property-portfolio-kpis { gap: 10px !important; }
 }
+
+/* Tenant portal: same light header, underline tabs and quiet panels as the
+   manager workspace, so both sides feel like one product. */
+body:not(#_) .tenant-portal-unit-header {
+  border: 1px solid var(--pe-border) !important;
+  border-radius: var(--pe-radius) !important;
+  background: var(--pe-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--pe-shadow-xs) !important;
+  color: var(--pe-text) !important;
+}
+body:not(#_) .tenant-portal-unit-header h1,
+body:not(#_) .tenant-portal-unit-header h2,
+body:not(#_) .tenant-portal-unit-header strong { color: var(--pe-text) !important; }
+body:not(#_) .tenant-portal-unit-header p,
+body:not(#_) .tenant-portal-unit-header span,
+body:not(#_) .tenant-portal-unit-header svg { color: var(--pe-text-secondary) !important; }
+body:not(#_) .tenant-portal-unit-header .tenant-portal-overline { color: var(--pe-text-tertiary) !important; }
+body:not(#_) .tenant-portal-unit-header [class*="status"],
+body:not(#_) .tenant-portal-unit-header [class*="badge"] {
+  border-color: #c6e7d3 !important;
+  background: #ecf8f1 !important;
+  color: #17663f !important;
+}
+body:not(#_) .tenant-portal-workspace-tabs {
+  gap: 4px !important;
+  margin-top: 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--pe-border) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 4px !important;
+}
+body:not(#_) .tenant-portal-workspace-tabs button {
+  min-height: 44px !important;
+  border: 0 !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--pe-text-tertiary) !important;
+  font-size: 13.5px !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+}
+body:not(#_) .tenant-portal-workspace-tabs button:hover { color: var(--pe-text) !important; }
+body:not(#_) .tenant-portal-workspace-tabs button.is-active {
+  border-bottom-color: var(--pe-navy) !important;
+  color: var(--pe-text) !important;
+  font-weight: 600 !important;
+}
+body:not(#_) .tenant-portal-due-count.is-overdue,
+body:not(#_) .tenant-portal-summary-pill.is-overdue {
+  border-color: #fecaca !important;
+  background: #fef2f2 !important;
+  color: #b42318 !important;
+}
+body:not(#_) .tenant-portal-next-step,
+body:not(#_) .tenant-portal-home-card {
+  border: 1px solid var(--pe-border) !important;
+  border-radius: var(--pe-radius) !important;
+  box-shadow: var(--pe-shadow-xs) !important;
+}
+body:not(#_) .tenant-portal-next-step .tenant-portal-primary {
+  min-height: 40px !important;
+  border: 1px solid var(--pe-navy) !important;
+  border-radius: var(--pe-radius-sm) !important;
+  background: var(--pe-navy) !important;
+  padding: 0 16px !important;
+  color: #fff !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+}
+body:not(#_) .tenant-portal-primary { border-color: var(--pe-navy) !important; background: var(--pe-navy) !important; }
+body:not(#_) .tenant-portal-panel-header {
+  border-bottom: 1px solid var(--pe-border) !important;
+  background: var(--pe-canvas) !important;
+  color: var(--pe-text) !important;
+}
+body:not(#_) .tenant-portal-panel-header h2,
+body:not(#_) .tenant-portal-panel-header button,
+body:not(#_) .tenant-portal-panel-header a,
+body:not(#_) .tenant-portal-panel-header span { color: var(--pe-text) !important; }
+body:not(#_) .tenant-portal-panel-header svg { color: var(--pe-text-tertiary) !important; }
+body:not(#_) .tenant-portal-unit-header { padding-bottom: 24px !important; min-height: 0 !important; }
