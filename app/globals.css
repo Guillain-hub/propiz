@@ -21270,3 +21270,163 @@ body:not(#_) .landlord-feedback-dismiss {
   background: transparent !important; color: rgba(255, 255, 255, .6) !important;
 }
 body:not(#_) .landlord-feedback-dismiss:hover { background: rgba(255, 255, 255, .1) !important; color: #fff !important; }
+
+/* --------------------------------------------------------------------------
+   Layout and organization
+   -------------------------------------------------------------------------- */
+
+/* KPI cards: label and icon on one line, the figure, a caption, progress at the bottom */
+body:not(#_) .property-portfolio-kpis { gap: 16px !important; }
+body:not(#_) .property-portfolio-kpi {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 6px !important;
+  min-height: 148px !important;
+  padding: 18px 20px !important;
+}
+body:not(#_) .property-portfolio-kpi > * { grid-column: auto !important; grid-row: auto !important; margin-left: 0 !important; }
+body:not(#_) .property-portfolio-kpi-heading {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  margin: 0 0 4px !important;
+}
+body:not(#_) .property-portfolio-kpi-heading > span:first-child {
+  color: var(--pe-text-secondary) !important;
+  font-size: 13px !important;
+  font-weight: 550 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+body:not(#_) .property-portfolio-kpi-icon {
+  position: static !important;
+  width: 30px !important;
+  height: 30px !important;
+  flex: 0 0 30px !important;
+  border-radius: 8px !important;
+  margin: 0 !important;
+}
+body:not(#_) .property-portfolio-kpi-icon svg { width: 16px !important; height: 16px !important; }
+body:not(#_) .property-portfolio-kpi > strong {
+  margin: 0 !important;
+  color: var(--pe-text) !important;
+  font-size: 26px !important;
+  font-weight: 650 !important;
+  letter-spacing: -.6px !important;
+  line-height: 1.15 !important;
+}
+body:not(#_) .property-portfolio-kpi > strong.is-arrears { color: #b54708 !important; }
+body:not(#_) .property-portfolio-kpi > p {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  color: var(--pe-text-tertiary) !important;
+  font-size: 12.5px !important;
+  line-height: 1.5 !important;
+}
+body:not(#_) .property-portfolio-kpi > p button { flex: 0 0 auto; color: var(--pe-brand) !important; font-weight: 600 !important; text-decoration: none !important; }
+body:not(#_) .property-portfolio-progress { margin-top: auto !important; }
+body:not(#_) .property-portfolio-alert-metrics { display: flex !important; gap: 22px !important; margin: 0 !important; }
+body:not(#_) .property-portfolio-alert-metrics strong { color: var(--pe-text) !important; font-size: 26px !important; font-weight: 650 !important; letter-spacing: -.6px; }
+body:not(#_) .property-portfolio-alert-metrics small { margin-left: 5px; color: var(--pe-text-tertiary) !important; font-size: 13px !important; }
+body:not(#_) .property-portfolio-kpi > strong { align-self: flex-start !important; text-align: left !important; }
+body:not(#_) .property-portfolio-kpi > p { text-align: left !important; }
+
+/* Section headings line up with the content edge */
+body:not(#_) .properties-ledger-heading > div { padding-left: 0 !important; padding-right: 0 !important; }
+body:not(#_) .properties-ledger-heading h2 { color: var(--pe-text) !important; font-size: 17px !important; font-weight: 650 !important; letter-spacing: -.3px !important; }
+
+/* Ledger column headings: sentence case, like every other table */
+body:not(#_) .properties-github-table thead th,
+body:not(#_) .landlord-content.is-property-command-center .landlord-section.is-properties-section .properties-github-table.property-ledger-table thead th {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.35 !important;
+}
+
+body:not(#_) .landlord-content .dashboard-heading-row h1,
+body:not(#_) .landlord-content .dashboard-heading-row h2 { color: var(--pe-text) !important; letter-spacing: -.5px !important; }
+body:not(#_) .property-portfolio-overview-heading h2 { color: var(--pe-text) !important; letter-spacing: -.5px !important; }
+
+/* Property page: tighter header, calmer overview cards, flat lists */
+body:not(#_) .property-manage-header { padding-bottom: 20px !important; }
+body:not(#_) .property-manager-action-card { gap: 6px !important; padding: 18px 20px !important; }
+body:not(#_) .property-manager-action-card-heading > span,
+body:not(#_) .property-manager-action-card-heading > span:first-of-type {
+  color: var(--pe-text-secondary) !important;
+  font-size: 13px !important;
+  font-weight: 550 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+body:not(#_) .property-manager-action-card > strong,
+body:not(#_) .property-manager-action-card h3 {
+  color: var(--pe-text) !important;
+  font-size: 22px !important;
+  font-weight: 650 !important;
+  letter-spacing: -.5px !important;
+}
+body:not(#_) .property-manager-action-card > button {
+  min-height: 34px !important;
+  height: 34px !important;
+  margin-top: auto !important;
+  border-radius: var(--pe-radius-sm) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+body:not(#_) .property-reference-summary-grid .unit-overview-card > header {
+  border-bottom: 1px solid var(--pe-border) !important;
+  background: #fff !important;
+}
+body:not(#_) .property-reference-summary-grid .unit-overview-card > header h3 { color: var(--pe-text) !important; font-size: 14px !important; font-weight: 650 !important; }
+body:not(#_) :is(.property-actions-needed-list, .property-reference-activity-list) { gap: 0 !important; padding: 4px 8px 8px !important; }
+body:not(#_) :is(.property-actions-needed-item, .property-reference-activity-list > article) {
+  margin: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid #f2f4f7 !important;
+  border-radius: 8px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transition: background-color .12s ease;
+}
+body:not(#_) :is(.property-actions-needed-item, .property-reference-activity-list > article):last-child { border-bottom: 0 !important; }
+body:not(#_) .property-actions-needed-item:hover { background: #f9fafb !important; }
+body:not(#_) .property-actions-needed-item strong,
+body:not(#_) .property-actions-needed-item.is-urgent strong { color: var(--pe-text) !important; font-weight: 600 !important; }
+body:not(#_) .property-actions-needed-section {
+  border-radius: 999px !important;
+  padding: 2px 8px !important;
+  background: #f2f4f7 !important;
+  color: var(--pe-text-secondary) !important;
+  font-size: 11.5px !important;
+  font-weight: 550 !important;
+}
+
+/* Phones: header controls in a tidy grid */
+@media (max-width: 760px) {
+  body:not(#_) .property-portfolio-header-controls {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+  body:not(#_) .property-portfolio-header-controls > * { width: 100% !important; min-width: 0 !important; margin: 0 !important; }
+  body:not(#_) .property-portfolio-header-controls > :is(label, div):first-child,
+  body:not(#_) .property-portfolio-header-controls > select { grid-column: 1 / -1 !important; }
+  body:not(#_) .property-portfolio-header-controls > button:last-child { width: 44px !important; }
+}
+@media (max-width: 760px) {
+  body:not(#_) .property-portfolio-header-controls > .properties-period-picker { grid-column: 1 / -1 !important; order: 1; }
+  body:not(#_) .property-portfolio-header-controls > .dashboard-portfolio-selector { grid-column: 1 !important; order: 2; }
+  body:not(#_) .property-portfolio-header-controls > .property-ledger-refresh-action { grid-column: 2 !important; order: 3; width: 44px !important; height: 100% !important; }
+  body:not(#_) .property-portfolio-header-controls > .property-ledger-primary-action { grid-column: 1 / -1 !important; order: 4; justify-content: center !important; }
+  body:not(#_) .properties-period-picker :is(select, button, div) { width: 100% !important; }
+}

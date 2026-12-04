@@ -8205,7 +8205,7 @@ function PropertyActionWorkspace({
                     <article className="property-manager-action-card">
                       <div className="property-manager-action-card-heading">
                         <span className="property-manager-action-icon"><CircleDollarSign size={17} /></span>
-                        <span>MONTHLY RENT</span>
+                        <span>Monthly rent</span>
                         {nextRentPaymentDate && (
                           <span className="property-manager-next-payment">
                             Next payment {dateLabel(nextRentPaymentDate)}
@@ -8226,7 +8226,7 @@ function PropertyActionWorkspace({
                     <article className="property-manager-action-card">
                       <div className="property-manager-action-card-heading">
                         <span className="property-manager-action-icon"><ClipboardCheck size={17} /></span>
-                        <span>INSPECTIONS</span>
+                        <span>Inspections</span>
                       </div>
                       <strong>{propertyInspections.length} {propertyInspections.length === 1 ? "Record" : "Records"}</strong>
                       <p>
@@ -8240,7 +8240,7 @@ function PropertyActionWorkspace({
                     <article className="property-manager-action-card">
                       <div className="property-manager-action-card-heading">
                         <span className="property-manager-action-icon"><Wrench size={17} /></span>
-                        <span>MAINTENANCE</span>
+                        <span>Maintenance</span>
                       </div>
                       <strong>{openPropertyMaintenance.length} Open {openPropertyMaintenance.length === 1 ? "Request" : "Requests"}</strong>
                       <p>{propertyMaintenance.length} total requests</p>
@@ -8251,7 +8251,7 @@ function PropertyActionWorkspace({
                     <article className="property-manager-action-card">
                       <div className="property-manager-action-card-heading">
                         <span className="property-manager-action-icon"><FileText size={17} /></span>
-                        <span>ACTIVE LEASES</span>
+                        <span>Active leases</span>
                       </div>
                       <strong>{activePropertyLeases.length} {activePropertyLeases.length === 1 ? "Lease" : "Leases"}</strong>
                       <p>
