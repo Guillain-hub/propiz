@@ -21178,3 +21178,95 @@ body:not(#_) .landlord-status-pill:is(.status-pending, .status-open, .status-sch
 }
 body:not(#_) .property-payment-method-cell strong { display: inline-block; text-transform: lowercase; font-weight: 600; }
 body:not(#_) .property-payment-method-cell strong::first-letter { text-transform: uppercase; }
+
+/* Notifications popover: a clean list, one icon style, hover instead of colored boxes */
+body:not(#_) .dashboard-activity-popover {
+  border: 1px solid var(--pe-border) !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+  box-shadow: 0 16px 32px -8px rgba(16, 24, 40, .16), 0 2px 6px rgba(16, 24, 40, .05) !important;
+}
+body:not(#_) .dashboard-popover-heading strong,
+body:not(#_) .dashboard-popover-heading h2,
+body:not(#_) .dashboard-popover-heading h3 { color: var(--pe-text) !important; }
+body:not(#_) .dashboard-popover-heading button { border: 0 !important; background: transparent !important; color: var(--pe-text-tertiary) !important; }
+body:not(#_) .dashboard-popover-heading button:hover { background: #f2f4f7 !important; color: var(--pe-text) !important; }
+body:not(#_) .dashboard-popover-activity {
+  margin: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid #f2f4f7 !important;
+  border-radius: 8px !important;
+  padding: 10px 8px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transition: background-color .12s ease;
+}
+body:not(#_) .dashboard-popover-activity:hover { background: #f9fafb !important; }
+body:not(#_) .dashboard-popover-activity > span,
+body:not(#_) .dashboard-popover-activity:nth-of-type(n) > span {
+  border: 1px solid var(--pe-green-100) !important;
+  background: var(--pe-green-50) !important;
+  color: var(--pe-brand) !important;
+}
+body:not(#_) .dashboard-popover-activity b { color: var(--pe-text) !important; font-weight: 600 !important; }
+body:not(#_) .dashboard-popover-activity small { color: var(--pe-text-tertiary) !important; }
+body:not(#_) .dashboard-popover-link {
+  border: 1px solid var(--pe-border-strong) !important;
+  background: #fff !important;
+  color: var(--pe-text) !important;
+  box-shadow: var(--pe-shadow-xs) !important;
+}
+body:not(#_) .dashboard-popover-link:hover { background: #f9fafb !important; }
+
+/* Property notifications tab: white card, plain rows, color only where it means something */
+body:not(#_) .property-action-review-panel {
+  border: 1px solid var(--pe-border) !important;
+  border-radius: var(--pe-radius) !important;
+  background: #fff !important;
+  box-shadow: var(--pe-shadow-xs) !important;
+}
+body:not(#_) .property-action-review-panel h3 { color: var(--pe-text) !important; font-size: 14px !important; font-weight: 650 !important; }
+body:not(#_) .property-action-review-card {
+  position: relative;
+  border-radius: 8px !important;
+  padding-left: 30px !important;
+  background: transparent !important;
+  transition: background-color .12s ease;
+}
+body:not(#_) .property-action-review-card:hover { background: #f9fafb !important; }
+body:not(#_) .property-action-review-card::before {
+  position: absolute; top: 19px; left: 12px;
+  width: 7px; height: 7px; border-radius: 50%;
+  background: #f79009; content: "";
+}
+body:not(#_) .property-action-review-card.is-urgent::before { background: #d92d20; }
+body:not(#_) .property-action-review-card strong,
+body:not(#_) .property-action-review-card.is-urgent strong { color: var(--pe-text) !important; }
+body:not(#_) .property-action-review-card span,
+body:not(#_) .property-action-review-card.is-urgent span { color: var(--pe-text-secondary) !important; }
+body:not(#_) .property-action-review-card small { color: var(--pe-brand) !important; font-weight: 600 !important; }
+
+/* Toasts: one dark surface, a colored icon, white text */
+body:not(#_) .landlord-feedback-toast {
+  align-items: center !important;
+  gap: 10px !important;
+  border: 1px solid rgba(255, 255, 255, .08) !important;
+  border-radius: 10px !important;
+  padding: 12px 12px 12px 14px !important;
+  background: var(--pe-green-950) !important;
+  color: #fff !important;
+  box-shadow: 0 16px 32px -8px rgba(16, 24, 40, .3), 0 2px 6px rgba(16, 24, 40, .1) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+body:not(#_) .landlord-feedback-toast > span { color: #fff !important; }
+body:not(#_) .landlord-feedback-toast > svg { color: #4ade80 !important; flex: 0 0 auto; }
+body:not(#_) .landlord-feedback-toast.is-error { background: #1f1416 !important; }
+body:not(#_) .landlord-feedback-toast.is-error::before {
+  width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; background: #f97066; content: "";
+}
+body:not(#_) .landlord-feedback-dismiss {
+  border: 0 !important; border-radius: 6px !important;
+  background: transparent !important; color: rgba(255, 255, 255, .6) !important;
+}
+body:not(#_) .landlord-feedback-dismiss:hover { background: rgba(255, 255, 255, .1) !important; color: #fff !important; }
