@@ -21109,3 +21109,72 @@ body:not(#_) :is(.landlord-field > span, .landlord-field > label, .landlord-form
 }
 body:not(#_) .landlord-field { gap: 6px !important; }
 body:not(#_) .landlord-field > span i { color: #d92d20 !important; }
+
+/* Navigation: soft green for the current page, quiet hover */
+body:not(#_) .landlord-sidebar .landlord-nav-item {
+  position: relative;
+  border-radius: var(--pe-radius-sm) !important;
+  color: var(--pe-text-secondary) !important;
+  font-weight: 550 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: background-color .15s ease, color .15s ease !important;
+}
+body:not(#_) .landlord-sidebar .landlord-nav-item svg { color: var(--pe-text-tertiary) !important; }
+body:not(#_) .landlord-sidebar .landlord-nav-item:hover { background: #f2f4f7 !important; color: var(--pe-text) !important; }
+body:not(#_) .landlord-sidebar .landlord-nav-item.is-active { background: var(--pe-green-50) !important; color: var(--pe-green-800) !important; font-weight: 650 !important; }
+body:not(#_) .landlord-sidebar .landlord-nav-item.is-active svg { color: var(--pe-brand) !important; }
+body:not(#_) .landlord-sidebar .landlord-nav-item.is-active::before {
+  position: absolute; top: 9px; bottom: 9px; left: -11px;
+  width: 3px; border-radius: 0 3px 3px 0; background: var(--pe-brand); content: "";
+}
+
+/* Row actions inside tables: soft green, so a long table is not a wall of solid buttons */
+body:not(#_) .property-ledger-row-actions .property-row-action-button.is-primary,
+body:not(#_) .landlord-section.is-properties-section .property-ledger-row-actions .property-row-action-button.is-primary {
+  border: 1px solid var(--pe-green-100) !important;
+  background: var(--pe-green-50) !important;
+  color: var(--pe-green-800) !important;
+  box-shadow: none !important;
+}
+body:not(#_) .property-ledger-row-actions .property-row-action-button.is-primary:hover:not(:disabled),
+body:not(#_) .landlord-section.is-properties-section .property-ledger-row-actions .property-row-action-button.is-primary:hover:not(:disabled) {
+  border-color: var(--pe-brand) !important;
+  background: var(--pe-brand) !important;
+  color: #fff !important;
+}
+
+/* Tables: gentle row hover */
+body:not(#_) :is(.properties-github-table, .property-payment-table, .maintenance-table, .properties-table) tbody tr {
+  transition: background-color .12s ease;
+}
+body:not(#_) :is(.properties-github-table, .property-payment-table, .maintenance-table, .properties-table) tbody tr:hover > td {
+  background-color: #fafbfc !important;
+}
+
+/* Status pills: sentence case, hairline ring, consistent colors */
+body:not(#_) .landlord-status-pill {
+  display: inline-block !important;
+  border-radius: 999px !important;
+  padding: 3px 9px !important;
+  background: #f2f4f7 !important;
+  color: #344054 !important;
+  box-shadow: inset 0 0 0 1px rgba(16, 24, 40, .08);
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 18px !important;
+  text-transform: lowercase !important;
+}
+body:not(#_) .landlord-status-pill::first-letter { text-transform: uppercase; }
+body:not(#_) .landlord-status-pill:is(.status-active, .status-paid, .status-completed, .status-verified, .status-recorded, .status-resolved, .status-closed) {
+  background: var(--pe-green-50) !important; color: var(--pe-green-800) !important; box-shadow: inset 0 0 0 1px var(--pe-green-100);
+}
+body:not(#_) .landlord-status-pill:is(.status-overdue, .status-rejected, .status-expired, .status-reversed, .status-urgent) {
+  background: #fef3f2 !important; color: #b42318 !important; box-shadow: inset 0 0 0 1px #fecdca;
+}
+body:not(#_) .landlord-status-pill:is(.status-pending, .status-open, .status-scheduled, .status-in_progress, .status-draft) {
+  background: #fffaeb !important; color: #b54708 !important; box-shadow: inset 0 0 0 1px #fedf89;
+}
+body:not(#_) .property-payment-method-cell strong { display: inline-block; text-transform: lowercase; font-weight: 600; }
+body:not(#_) .property-payment-method-cell strong::first-letter { text-transform: uppercase; }
