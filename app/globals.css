@@ -21465,3 +21465,80 @@ body:not(#_) .tenant-portal-home-card > button.is-primary:hover:not(:disabled) {
 body:not(#_) .tenant-portal-home-card > button { min-height: 36px !important; height: 36px !important; border-radius: var(--pe-radius-sm) !important; font-size: 13px !important; }
 body:not(#_) .tenant-portal-home-card-heading + strong,
 body:not(#_) .tenant-portal-home-card > strong { color: var(--pe-text) !important; font-size: 22px !important; font-weight: 650 !important; letter-spacing: -.5px !important; }
+
+/* Property workspace header: no forced height, tabs sit right under it */
+body:not(#_) .property-manage-header { min-height: 0 !important; height: auto !important; }
+
+/* Panel headers: white with a divider, title in ink, no decorative dot */
+body:not(#_) .unit-overview-card > header {
+  border-bottom: 1px solid var(--pe-border) !important;
+  background: #fff !important;
+}
+body:not(#_) .unit-overview-card > header h3 { color: var(--pe-text) !important; font-size: 14px !important; font-weight: 650 !important; }
+body:not(#_) .unit-overview-card > header h3 > i:empty { display: none !important; }
+body:not(#_) .unit-overview-card > header > span { color: var(--pe-text-tertiary) !important; font-size: 12.5px !important; }
+
+/* Lease summary: one card, facts in a flat grid with dividers */
+body:not(#_) .unit-lease-summary-card {
+  border: 1px solid var(--pe-border) !important;
+  border-radius: var(--pe-radius) !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+body:not(#_) .unit-lease-summary-fields {
+  gap: 0 !important;
+  border: 1px solid var(--pe-border) !important;
+  border-radius: var(--pe-radius-sm) !important;
+  overflow: hidden;
+}
+body:not(#_) .unit-lease-summary-fields > div {
+  margin: 0 !important;
+  border: 0 !important;
+  border-right: 1px solid var(--pe-border) !important;
+  border-radius: 0 !important;
+  background: #fcfcfd !important;
+}
+body:not(#_) .unit-lease-summary-fields > div:last-child { border-right: 0 !important; }
+body:not(#_) .unit-lease-summary-fields dt { color: var(--pe-text-tertiary) !important; font-size: 12px !important; font-weight: 500 !important; }
+body:not(#_) .unit-lease-summary-fields dd { color: var(--pe-text) !important; font-size: 14px !important; font-weight: 600 !important; }
+body:not(#_) .unit-lease-action-button:not(.is-primary) {
+  border: 1px solid var(--pe-border-strong) !important;
+  background: #fff !important;
+  color: var(--pe-text) !important;
+  box-shadow: var(--pe-shadow-xs) !important;
+}
+body:not(#_) .unit-lease-action-button:not(.is-primary):hover { background: #f9fafb !important; }
+@media (max-width: 760px) {
+  body:not(#_) .unit-lease-summary-fields > div { border-right: 0 !important; border-bottom: 1px solid var(--pe-border) !important; }
+  body:not(#_) .unit-lease-summary-fields > div:last-child { border-bottom: 0 !important; }
+}
+
+/* Empty states: calm, no dashed box */
+body:not(#_) .unit-lease-empty {
+  border: 0 !important;
+  background: transparent !important;
+  padding-block: 36px !important;
+}
+
+/* Maintenance summary: same card language as the dashboard */
+body:not(#_) .maintenance-kpi-card {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  border: 1px solid var(--pe-border) !important;
+  border-radius: var(--pe-radius) !important;
+  padding: 18px 20px !important;
+  background: #fff !important;
+  box-shadow: var(--pe-shadow-xs) !important;
+}
+body:not(#_) .maintenance-kpi-card > span:first-child { color: var(--pe-text-secondary) !important; font-size: 13px !important; font-weight: 550 !important; }
+body:not(#_) .maintenance-kpi-card strong { color: var(--pe-text) !important; font-size: 26px !important; font-weight: 650 !important; letter-spacing: -.6px !important; line-height: 1.15 !important; }
+body:not(#_) .maintenance-kpi-card > div { display: flex !important; align-items: center !important; justify-content: space-between !important; }
+body:not(#_) .maintenance-kpi-card small { color: var(--pe-text-tertiary) !important; font-size: 12.5px !important; }
+body:not(#_) .maintenance-urgent-badge {
+  border: 0 !important; border-radius: 999px !important; padding: 2px 9px !important;
+  background: #fef3f2 !important; color: #b42318 !important; box-shadow: inset 0 0 0 1px #fecdca !important;
+  font-size: 12px !important; font-weight: 600 !important;
+}
+body:not(#_) .property-manage-header { padding-bottom: 16px !important; overflow: visible !important; }
+body:not(#_) .property-manage-tabs { margin-top: 0 !important; }
