@@ -1399,7 +1399,7 @@ export function TenantPortal() {
                   {awaitingSignOff.length > 0 ? <ClipboardCheck size={19} /> : <Banknote size={19} />}
                 </span>
                 <div>
-                  <span className="tenant-portal-overline">NEXT STEP REQUIRED</span>
+                  <span className="tenant-portal-overline">Next step</span>
                   <strong>
                     {awaitingSignOff.length > 0
                       ? `Review & Sign Your ${inspectionTypeLabel(awaitingSignOff[0].type)} (${inspectionCodes.get(awaitingSignOff[0].id) ?? "Inspection"})`
@@ -1428,7 +1428,7 @@ export function TenantPortal() {
               <article className="tenant-portal-home-card">
                 <div className="tenant-portal-home-card-heading">
                   <span className="tenant-portal-home-card-icon"><Building2 size={15} /></span>
-                  <span className="tenant-portal-overline">NEXT RENT</span>
+                  <span className="tenant-portal-overline">Next rent</span>
                   <span className={`tenant-portal-summary-pill ${overdueCharges.length > 0 ? "is-overdue" : outstandingBalance > 0 ? "is-due" : "is-good"}`}>
                     {overdueCharges.length > 0 ? "Overdue" : outstandingBalance > 0 ? `Due ${dateLabel(nextDueDate)}` : currentCharge?.status === "PAID" ? "Paid" : "On track"}
                   </span>
@@ -1443,7 +1443,7 @@ export function TenantPortal() {
               <article className="tenant-portal-home-card">
                 <div className="tenant-portal-home-card-heading">
                   <span className="tenant-portal-home-card-icon"><ClipboardCheck size={15} /></span>
-                  <span className="tenant-portal-overline">INSPECTION</span>
+                  <span className="tenant-portal-overline">Inspection</span>
                   <span className={`tenant-portal-summary-pill ${awaitingSignOff.length > 0 ? "is-due" : "is-good"}`}>
                     {awaitingSignOff.length > 0 ? `${awaitingSignOff.length} Pending` : upcomingInspections.length > 0 ? `${upcomingInspections.length} Upcoming` : "Clear"}
                   </span>
@@ -1471,7 +1471,7 @@ export function TenantPortal() {
               <article className="tenant-portal-home-card">
                 <div className="tenant-portal-home-card-heading">
                   <span className="tenant-portal-home-card-icon"><Wrench size={15} /></span>
-                  <span className="tenant-portal-overline">MAINTENANCE</span>
+                  <span className="tenant-portal-overline">Maintenance</span>
                   <span className="tenant-portal-summary-pill is-good">{activeRequests.length} Active</span>
                 </div>
                 <strong className="tenant-portal-home-card-value">
@@ -1490,7 +1490,7 @@ export function TenantPortal() {
               <article className="tenant-portal-home-card">
                 <div className="tenant-portal-home-card-heading">
                   <span className="tenant-portal-home-card-icon"><FileText size={15} /></span>
-                  <span className="tenant-portal-overline">ACTIVE LEASE</span>
+                  <span className="tenant-portal-overline">Active lease</span>
                   <span className="tenant-portal-summary-pill is-good">{lease ? statusLabel(lease.status) : "Unavailable"}</span>
                 </div>
                 <strong className="tenant-portal-home-card-value">
