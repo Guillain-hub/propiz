@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { SiteShell } from "@/components/site-shell";
+import { DrawerBehavior } from "@/components/drawer-behavior";
 import "./globals.css";
 
 const inter = Inter({
@@ -28,6 +29,7 @@ export default function RootLayout({
     <html lang="en" className={inter.variable}>
       <body>
         <SiteShell>{children}</SiteShell>
+        <DrawerBehavior />
       </body>
     </html>
   );
